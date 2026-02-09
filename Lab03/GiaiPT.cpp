@@ -3,11 +3,14 @@
 using namespace std;
 int main()
 {
+	// Input 
 	double a, b, c, delta, x1, x2;
 	cout << "Giai phuong trinh ax^2 + bx + c = 0" << endl
 		 << "Hay nhap lan luot a, b, c" << endl;
 	cin >> a >> b >> c;
 	cout << "Phuong trinh la: " << a << "x^2 + " << b << "x + "<< c << " = 0" << endl;
+	
+	// Processing & Output
 	delta = b * b - 4 * a * c;
 	if (delta < 0)
 	{
