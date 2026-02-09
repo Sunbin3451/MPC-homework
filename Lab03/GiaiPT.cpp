@@ -3,6 +3,10 @@
 using namespace std;
 int main()
 {
+	// tesssssssssssssssssssssssssssssssssssstt
+
+
+
 	double a, b, c, delta, x1, x2;
 	cout << "Giai phuong trinh ax^2 + bx + c = 0" << endl
 		 << "Hay nhap lan luot a, b, c" << endl;
